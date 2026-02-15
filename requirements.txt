@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-openai
+langchain-google-genai
+langchain-groq
+langchain-chroma
+langchain-huggingface  
+chromadb
+pydantic
+python-dotenv
+tiktoken
+termcolor
+sentence-transformers  

@@ -1,0 +1,1 @@
+We need SSO login for enterprise users. Currently authentication is manual and this blocks rollout. Also the dashboard loads very slowly when more than 500 records are displayed. Priority is high.
