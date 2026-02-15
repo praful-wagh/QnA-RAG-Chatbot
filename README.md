@@ -60,7 +60,7 @@ This architecture prioritizes modularity, cost-efficiency, and developer experie
 
 
 ```text
-ai_assignment/
+QnA-RAG-Chatbot/
 ├── config.py              # Central configuration (Models, API Keys, Paths)
 ├── main.py                # Entry point (CLI Tool)
 ├── requirements.txt       # Python dependencies
