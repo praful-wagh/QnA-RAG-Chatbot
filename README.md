@@ -58,7 +58,9 @@ This architecture prioritizes modularity, cost-efficiency, and developer experie
 
 ## 📂 Folder Structure
 
-QnA-RAG-Chatbot/
+
+```text
+ai_assignment/
 ├── config.py              # Central configuration (Models, API Keys, Paths)
 ├── main.py                # Entry point (CLI Tool)
 ├── requirements.txt       # Python dependencies
@@ -75,7 +77,7 @@ QnA-RAG-Chatbot/
     ├── vector_store.py    # RAG Logic (ChromaDB + HuggingFace)
     └── processor.py       # Core Logic (Prompt Engineering + Chains)
 
-
+```
 
 
 ## 🚀 Instructions to Run
